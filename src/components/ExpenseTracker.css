@@ -1,0 +1,98 @@
+body {
+  background-color: #1e1b29;
+  color: #f9fafb;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.tracker-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #c084fc;
+}
+
+.balance-box {
+  background: #2a233a;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px rgba(192, 132, 252, 0.4);
+}
+
+.balance {
+  font-size: 2rem;
+  color: #facc15;
+}
+
+.transaction-inputs input {
+  margin: 8px;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.transaction-inputs button {
+  background: #c084fc;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #fff;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.transaction-inputs button:hover {
+  background: #a855f7;
+}
+
+.transactions-list {
+  margin-top: 15px;
+}
+
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 8px;
+}
+
+.transaction.income {
+  background: #064e3b;
+  color: white;
+}
+
+.transaction.expense {
+  background: #7f1d1d;
+  color: white;
+}
+
+.transaction button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+.chart-btn {
+  margin-top: 20px;
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  background: #c084fc;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.chart-btn:hover {
+  background: #9333ea;
+}
